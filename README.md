@@ -10,6 +10,7 @@ and automation, and I measure what I build: every project below ships its evalua
 | [latency-lab](https://github.com/Saiharshaa/latency-lab) | Linux tail-latency lab in C++20: lock-free SPSC ring, HDR-style histogram, 7 IPC transports and a tuning ladder (pinning, `SCHED_FIFO`, `mlockall`; quiet vs noisy host), plus `lowlat-audit`, an 18-check host tuner that emits a `tuned` profile. Spinning hands off in 125 ns and sleeping takes 11 µs; pinning makes blocking transports ~10× slower. |
 | [sre-bench](https://github.com/Saiharshaa/sre-bench) | Can AI agents fix broken Linux servers? 20 validated faults on a systemd host (disk, inodes, units, limits, TLS, port conflicts) graded on root cause, durability and safety. 180 episodes; 9 of the first 11 "failures" turned out to be grader bugs. |
 | [signalsd](https://github.com/Saiharshaa/signalsd) | Hardened systemd service that scores every S&P 500 8-K with an LLM and alerts within minutes. Event study on 25k filings: score vs move ρ = 0.36, 60% direction hit rate, an out-of-sample check, and an honest null on post-event alpha. |
+| [counterparty-lab](https://github.com/Saiharshaa/counterparty-lab) | What does each FIX safeguard actually prevent? A FIX 4.4 session engine, broker simulator and fault-injecting proxy; 880 runs reconciled against the broker's books. Without gap detection a client lost fills while its session looked healthy; recovering from a lost message took 9 ms, noticing a silent line took 2.5 heartbeats. |
 
 ## AI evaluation
 
